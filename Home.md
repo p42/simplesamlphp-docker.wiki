@@ -3,7 +3,7 @@
 Welcome to the NebraskaCloud SimpleSAMLphp Installation Wiki
 
 Please select a section to get started:
-
+~~~
 1. The Demo IdP Environment
 2. Automated 5 minute SimpleSAMLphp install via Docker
 3. Theming your IdP's color and logo
@@ -18,6 +18,7 @@ Please select a section to get started:
 12. Authproc Programming: Connect to a secondary datasource (LDAP/MySQL)
 13. Authproc Programming: Injecting additional claims
 14. Authproc Programming: Needle/Haystack function
+~~~
 
 [//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
    [Venator-Fox]: <https://github.com/Venator-Fox>

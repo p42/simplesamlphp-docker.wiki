@@ -3,9 +3,10 @@
 Welcome to the NebraskaCloud SimpleSAMLphp Installation Wiki
 
 Please select a section to get started:
-Section 01 - The Demo IdP Environment
-Section 02 - Automated 5 minute SimpleSAMLphp install via Docker
-Section 03 - Theming your IdP's color and logo
+
+* Section 01 - The Demo IdP Environment
+* Section 02 - Automated 5 minute SimpleSAMLphp install via Docker
+* Section 03 - Theming your IdP's color and logo
 Section 04 - Adding an LDAP based directory (AD, OpenDirectory, OpenLDAP) as Authsource to your IdP
 Section 05 - Setup your IdP as a proxy to allow Google IdP as an Authsource
 Section 06 - Setup NebraskaCloud IdP as a proxy to allow your IdP as an Authsource

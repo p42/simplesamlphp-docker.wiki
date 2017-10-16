@@ -5,18 +5,18 @@ Welcome to the NebraskaCloud SimpleSAMLphp Installation Wiki
 Please select a section to get started:  
 [Section 01] The Demo IdP Environment  
 [Section 02] Automated 5 minute SimpleSAMLphp install via Docker  
-[Section 03] Theming your IdP's color and logo
-[Section 04] Adding an LDAP based directory (AD, OpenDirectory, OpenLDAP) as Authsource to your IdP
-[Section 05] Setup your IdP as a proxy to allow Google IdP as an Authsource
-[Section 06] Setup NebraskaCloud IdP as a proxy to allow your IdP as an Authsource
-[Section 07] Custom Schemas in Google Directory
-[Section 08] Setup a claims viewer SP
-[Section 09] Attributes and standardization notes
-[Section 10] Authproc Programming: Attribute manipulation
-[Section 11] Authproc Programming: Blocking logins from insufficient claims
-[Section 12] Authproc Programming: Connect to a secondary datasource (LDAP/MySQL)
-[Section 13] Authproc Programming: Injecting additional claims
-[Section 14] Authproc Programming: Needle/Haystack function
+[Section 03] Theming your IdP's color and logo  
+[Section 04] Adding an LDAP based directory (AD, OpenDirectory, OpenLDAP) as Authsource to your IdP  
+[Section 05] Setup your IdP as a proxy to allow Google IdP as an Authsource  
+[Section 06] Setup NebraskaCloud IdP as a proxy to allow your IdP as an Authsource  
+[Section 07] Custom Schemas in Google Directory  
+[Section 08] Setup a claims viewer SP  
+[Section 09] Attributes and standardization notes  
+[Section 10] Authproc Programming: Attribute manipulation  
+[Section 11] Authproc Programming: Blocking logins from insufficient claims  
+[Section 12] Authproc Programming: Connect to a secondary datasource (LDAP/MySQL)  
+[Section 13] Authproc Programming: Injecting additional claims  
+[Section 14] Authproc Programming: Needle/Haystack function  
 
 [//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
    [Section 01]: <https://github.com/p42/simplesamlphp-docker/wiki/Section-01>

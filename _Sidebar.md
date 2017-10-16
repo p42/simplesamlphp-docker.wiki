@@ -1,5 +1,8 @@
-[Section 01] The Demo IdP
-[Section 02] Automated Install 
+Preparation:  
+[Section 01] The Demo IdP  
+[Section 02] Automated Install  
+
+Configuration:  
 [Section 03] Theming  
 [Section 04] Authsources  
 [Section 05] Proxy Google IdP  
@@ -15,7 +18,8 @@ Authproc Programming:
 [Section 13] Injecting claims  
 [Section 14] Needle/Haystack  
 
-[Section 15] Production Notes: systemd Targets, LDAPS Certificates   
+Production Notes:  
+[Section 15] systemd, LDAPS   
 
 [//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
    [Section 01]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-01>

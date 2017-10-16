@@ -1,9 +1,10 @@
-### Automated SimpleSAMLphp install via Docker
-The install is automated via Docker. Run this:
+### Automated 5 minute SimpleSAMLphp install via Docker
+
+The install is automated via Docker. Example, run this:
 ~~~
 docker run --name some-simplesamlphp -p80:80 venatorfox/simplesamlphp:latest
 ~~~
-Done. Visit https://localhost
+Done, It's Installed. Visit https://localhost
 
 This automated installation was from a different project. There is nothing organization specific in it.
 What it does --> Installs: CentOS7, NGINX, FPM, SimpleSAMLphp, required php extensions.

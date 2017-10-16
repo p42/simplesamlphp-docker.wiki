@@ -2,7 +2,7 @@
 
 #### Welcome to the NebraskaCloud SimpleSAMLphp Installation Wiki
 
-Please ensure you have the following requirements:
+Please ensure you have the following requirements:  
 -Blah blah  
 -Blah blah 2  
 -Blah blah 3  

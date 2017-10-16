@@ -6,8 +6,8 @@
 -Some Linux instance (CentOS7 will be used in these docs, Windows untested.)  
 -Git CLI https://git-scm.com/downloads  
 -Docker Community Edition https://www.docker.com/community-edition#/download  
--Docker Compose (Development) https://github.com/docker/compose/releases  
--systemd (Production)  
+-Docker Compose (For Development) https://github.com/docker/compose/releases  
+-systemd (For Production)  
 
 ##### Please select a section to get started:  
 [Section 01] The Demo IdP Environment  

@@ -13,7 +13,7 @@ Authproc Programming:
 [Section 11] Blocking logins  
 [Section 12] Secondary datasource  
 [Section 13] Injecting claims  
-[Section 14] Needle/Haystack function  
+[Section 14] Needle/Haystack  
 
 [Section 15] Production Notes: systemd Targets, LDAPS Certificates   
 

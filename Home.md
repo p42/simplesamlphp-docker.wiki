@@ -1,6 +1,6 @@
 [![](https://img.shields.io/badge/Project-Public-blue.svg)]() [![](https://img.shields.io/badge/Version-1.14.16-blue.svg)](https://opensource.org/licenses/MIT) ![GitHub Open Issues](https://img.shields.io/github/issues/ESUCC/ssp-demo-config.svg) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Welcome to the NebraskaCloud SimpleSAMLphp Installation Wiki
+#### Welcome to the NebraskaCloud SimpleSAMLphp Installation Wiki
 
 ##### Please select a section to get started:  
 [Section 01] The Demo IdP Environment  

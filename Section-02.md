@@ -95,7 +95,7 @@ Create the container:
 docker create \
   --privileged \
   --name=idp-letsencrypt \
-  -v /opt/docker/volumes/idp-letsencrypt/config:/config:Z \
+  -v /opt/docker/volumes/idp-letsencrypt/:/config:Z \
   -e PGID=1000 -e PUID=1000  \
   -e EMAIL=adam.zheng@esu99.org \
   -e URL=idp.esu99.org \

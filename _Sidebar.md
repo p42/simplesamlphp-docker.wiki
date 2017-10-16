@@ -1,12 +1,12 @@
 [Section 01] The Demo IdP
 [Section 02] Automated Install 
-[Section 03] Theming 
-[Section 04] Adding an Authsource  
-[Section 05] Google IdP as an Authsource  
-[Section 06] Your IdP as an Authsource  
-[Section 07] Custom Schemas in Google Directory  
-[Section 08] Setup a claims viewer SP  
-[Section 09] Attributes and standardization notes  
+[Section 03] Theming  
+[Section 04] Authsources  
+[Section 05] Proxy Google IdP  
+[Section 06] Proxy Your IdP  
+[Section 07] Google Directory  
+[Section 08] Claims Viewer SP  
+[Section 09] Standardization Notes  
 [Section 10] Programming: Attribute manipulation  
 [Section 11] Programming: Blocking logins from insufficient claims  
 [Section 12] Programming: Connect to a secondary datasource (LDAP/MySQL)  

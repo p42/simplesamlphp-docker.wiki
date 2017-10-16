@@ -2,8 +2,8 @@
 
 #### Welcome to the NebraskaCloud SimpleSAMLphp Installation Wiki
 
-~~~
 ##### Please ensure you have the following requirements:  
+~~~
 -Some Linux instance (CentOS7 will be used in these docs. Windows untested.)  
 -Docker  
 -Docker Compose (Development)  

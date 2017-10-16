@@ -2,7 +2,7 @@
 
 Welcome to the NebraskaCloud SimpleSAMLphp Installation Wiki
 
-Please select a section to get started:  
+##### Please select a section to get started:  
 [Section 01] The Demo IdP Environment  
 [Section 02] Automated 5 minute SimpleSAMLphp install via Docker  
 [Section 03] Theming your IdP's color and logo  

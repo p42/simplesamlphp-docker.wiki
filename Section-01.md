@@ -1,4 +1,4 @@
-## This Demo IdP
+### This Demo IdP
 
 This IdP will be the playground to work with.
 It is similar to how the Development IdP dev-idp.nebraskacloud.org is setup.

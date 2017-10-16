@@ -10,9 +10,9 @@
 
 Authproc Programming:  
 [Section 10] Attribute manipulation  
-[Section 11] Blocking logins from insufficient claims  
-[Section 12] Connect to a secondary datasource (LDAP/MySQL)  
-[Section 13] Injecting additional claims  
+[Section 11] Blocking logins  
+[Section 12] Secondary datasource  
+[Section 13] Injecting claims  
 [Section 14] Needle/Haystack function  
 
 [Section 15] Production Notes: systemd Targets, LDAPS Certificates   

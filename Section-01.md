@@ -56,9 +56,6 @@ All of this will already be done when you clone the repository.
 
 Add fake orgs ESU100 and ESU999 for IdP SP federation examples.
 
----
-Last updated by [Venator-Fox] (Adam Zheng) on 13 October 2017
-
 [//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
    [Venator-Fox]: <https://github.com/Venator-Fox>
    [isaacson]: <https://github.com/isaacson>

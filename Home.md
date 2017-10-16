@@ -3,9 +3,9 @@
 #### Welcome to the NebraskaCloud SimpleSAMLphp Installation Wiki
 
 Please ensure you have the following requirements:
-- Blah blah  
-- Blah blah 2  
-- Blah blah 3  
+-Blah blah  
+-Blah blah 2  
+-Blah blah 3  
 
 ##### Please select a section to get started:  
 [Section 01] The Demo IdP Environment  

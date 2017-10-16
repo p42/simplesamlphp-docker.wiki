@@ -24,6 +24,7 @@
 [Section 12] Authproc Programming: Connect to a secondary datasource (LDAP/MySQL)  
 [Section 13] Authproc Programming: Injecting additional claims  
 [Section 14] Authproc Programming: Needle/Haystack function  
+[Section 15] Production Notes: systemd Targets, LDAPS Certificates   
 
 [//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
    [Section 01]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-01>
@@ -40,3 +41,4 @@
    [Section 12]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-12>
    [Section 13]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-13>
    [Section 14]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-14>
+   [Section 15]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-15>

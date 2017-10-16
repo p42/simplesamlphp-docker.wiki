@@ -1,4 +1,4 @@
-## Section 02 - Automated SimpleSAMLphp install via Docker
+### Automated SimpleSAMLphp install via Docker
 The install is automated via Docker. Run this:
 ~~~
 docker run --name some-simplesamlphp -p80:80 venatorfox/simplesamlphp:latest

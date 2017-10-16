@@ -1,7 +1,7 @@
 [Section 01] The Demo IdP
 [Section 02] Automated Install 
 [Section 03] Theming 
-[Section 04] Adding an Authsource 
+[Section 04] Adding an Authsource  
 [Section 05] Google IdP as an Authsource  
 [Section 06] Your IdP as an Authsource  
 [Section 07] Custom Schemas in Google Directory  

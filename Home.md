@@ -2,11 +2,13 @@
 
 #### Welcome to the NebraskaCloud SimpleSAMLphp Installation Wiki
 
+~~~
 ##### Please ensure you have the following requirements:  
-`-Some Linux instance (CentOS7 will be used in these docs. Windows is untested.)`  
-`-Docker`  
+-Some Linux instance (CentOS7 will be used in these docs. Windows is untested.)  
+-Docker  
 -Docker Compose (Development)  
 -systemd (Production)  
+~~~
 
 ##### Please select a section to get started:  
 [Section 01] The Demo IdP Environment  

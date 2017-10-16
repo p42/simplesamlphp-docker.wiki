@@ -4,9 +4,10 @@
 
 ##### Requirements:  
 ~~~
--Some Linux instance (CentOS7 will be used in these docs. Windows untested.)  
--Docker  
--Docker Compose (Development)  
+-Some Linux instance (CentOS7 will be used in these docs, Windows untested.)  
+-Git CLI https://git-scm.com/downloads  
+-Docker Community Edition https://www.docker.com/community-edition#/download  
+-Docker Compose (Development) https://github.com/docker/compose/releases  
 -systemd (Production)  
 ~~~
 

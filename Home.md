@@ -19,4 +19,17 @@ Please select a section to get started:
 [Section 14] Authproc Programming: Needle/Haystack function  
 
 [//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
-   [Section 01]: <https://github.com/p42/simplesamlphp-docker/wiki/Section-01>
+   [Section 01]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-01>
+   [Section 02]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-02>
+   [Section 03]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-03>
+   [Section 04]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-04>
+   [Section 05]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-05>
+   [Section 06]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-06>
+   [Section 07]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-07>
+   [Section 08]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-08>
+   [Section 09]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-09>
+   [Section 10]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-10>
+   [Section 11]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-11>
+   [Section 12]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-12>
+   [Section 13]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-13>
+   [Section 14]: <https://github.com/ESUCC/ssp-demo-config/wiki/Section-14>
